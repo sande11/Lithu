@@ -20,6 +20,7 @@ const loaders = {
   about: () => import('./pages/About.jsx'),
   contact: () => import('./pages/Contact.jsx'),
   legal: () => import('./pages/Legal.jsx'),
+  deleteaccount: () => import('./pages/DeleteAccount.jsx'),
   notfound: () => import('./pages/NotFound.jsx'),
   thanks: () => import('./pages/ThankYou.jsx'),
   outsourcing: () => import('./pages/Outsourcing.jsx'),

@@ -11,7 +11,7 @@ export default function Legal({ route, doc }) {
         <h1>{d.title.includes('VepiFind') ? d.title : `VepiFind ${d.title}`}</h1>
       </header>
       <div className="legal-body glass" dangerouslySetInnerHTML={{ __html: d.html }} />
-      <p className="legal-links"><a className="link" href="/products/vepifind/">Back to the VepiFind app</a> <a className="link" href={other[1]}>{other[0]}</a></p>
+      <p className="legal-links"><a className="link" href="/products/vepifind/">Back to the VepiFind app</a> <a className="link" href={other[1]}>{other[0]}</a> <a className="link" href="/products/vepifind/delete-account/">Delete your VepiFind account</a></p>
     </article>
   </Layout>;
 }

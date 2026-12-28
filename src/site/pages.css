@@ -115,6 +115,11 @@ a.cap { color: inherit; }
 .legal-body strong { color: #dbe4fb; }
 .legal-summary { padding: 14px 16px; border-radius: 12px; background: rgba(47, 123, 255, .1); border: 1px solid rgba(63, 208, 255, .25); }
 .legal-links { display: flex; flex-wrap: wrap; gap: 12px 28px; margin-top: 24px; }
+.legal-body a.btn-primary { color: #060a18; }
+/* numbered steps on the VepiFind delete-account page */
+.del-steps { list-style: none; counter-reset: step; padding: 0; margin: 0 0 16px; display: grid; gap: 10px; }
+.del-steps li { counter-increment: step; position: relative; padding-left: 40px; min-height: 28px; }
+.del-steps li::before { content: counter(step); position: absolute; left: 0; top: -1px; width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; font: 600 14px var(--body); color: #dbe4fb; background: rgba(47, 123, 255, .16); border: 1px solid rgba(63, 208, 255, .3); }
 .nf-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px 24px; }
 
 /* footer columns */

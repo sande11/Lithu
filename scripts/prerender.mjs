@@ -21,7 +21,7 @@ const fontPreloads = ['sora-latin-wght-normal', 'figtree-latin-wght-normal']
   .filter(Boolean).map((f) => `/assets/${f}`);
 // Map page keys to their JS chunk so the browser can start fetching it immediately.
 const chunkFor = (page) => {
-  const name = { home: 'Home', services: 'Services', service: 'Service', remote: 'Remote', products: 'Products', vepifind: 'VepiFind', about: 'About', contact: 'Contact', legal: 'Legal', notfound: 'NotFound', thanks: 'ThankYou', outsourcing: 'Outsourcing' }[page];
+  const name = { home: 'Home', services: 'Services', service: 'Service', remote: 'Remote', products: 'Products', vepifind: 'VepiFind', about: 'About', contact: 'Contact', legal: 'Legal', deleteaccount: 'DeleteAccount', notfound: 'NotFound', thanks: 'ThankYou', outsourcing: 'Outsourcing' }[page];
   const f = assets.find((a) => a.startsWith(`${name}-`) && a.endsWith('.js'));
   return f ? `/assets/${f}` : null;
 };

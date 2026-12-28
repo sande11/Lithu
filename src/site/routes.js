@@ -70,6 +70,13 @@ export const routes = [
     breadcrumbs: [HOME, PRODUCTS, VEPIFIND, ['Terms of service', '/products/vepifind/terms/']],
   },
   {
+    // The "Delete account URL" on VepiFind's Google Play listing.
+    path: '/products/vepifind/delete-account/', page: 'deleteaccount', og: 'vepifind', priority: 0.3, changefreq: 'yearly',
+    title: 'Delete Your VepiFind Account | Sande Technologies',
+    description: 'How to delete your VepiFind account in the app or by email, which data Sande Technologies deletes, what it keeps and for how long.',
+    breadcrumbs: [HOME, PRODUCTS, VEPIFIND, ['Delete your account', '/products/vepifind/delete-account/']],
+  },
+  {
     path: '/about/', page: 'about', og: 'about', type: 'AboutPage', priority: 0.7,
     title: 'About Sande Technologies | Software Company in Lilongwe',
     description: 'Sande Technologies is a software company in Lilongwe, Malawi, founded by Kelvin Sande. We build our own apps and work with clients as an agency and remote team.',

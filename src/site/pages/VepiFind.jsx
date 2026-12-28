@@ -198,7 +198,7 @@ export default function VepiFind({ route }) {
       <section className="section" aria-labelledby="legal-title">
         <div className="head" data-reveal>
           <h2 id="legal-title" className="h2-sm">Privacy and terms</h2>
-          <p>Read how VepiFind handles your data in the <a className="link inline" href="/products/vepifind/privacy-policy/">VepiFind privacy policy</a>, and the rules for using the app in the <a className="link inline" href="/products/vepifind/terms/">VepiFind terms of service</a>. VepiFind is made by <a className="link inline" href="/about/">Sande Technologies</a>, which also builds <a className="link inline" href="/mobile-app-development/">mobile apps for clients</a>.</p>
+          <p>Read how VepiFind handles your data in the <a className="link inline" href="/products/vepifind/privacy-policy/">VepiFind privacy policy</a>, and the rules for using the app in the <a className="link inline" href="/products/vepifind/terms/">VepiFind terms of service</a>. You can <a className="link inline" href="/products/vepifind/delete-account/">delete your VepiFind account</a> at any time. VepiFind is made by <a className="link inline" href="/about/">Sande Technologies</a>, which also builds <a className="link inline" href="/mobile-app-development/">mobile apps for clients</a>.</p>
         </div>
       </section>
 

@@ -8,8 +8,9 @@ import vepifind from './VepiFind.jsx';
 import about from './About.jsx';
 import contact from './Contact.jsx';
 import legal from './Legal.jsx';
+import deleteaccount from './DeleteAccount.jsx';
 import notfound from './NotFound.jsx';
 import thanks from './ThankYou.jsx';
 import outsourcing from './Outsourcing.jsx';
 
-export const pages = { home, services, service, remote, products, vepifind, about, contact, legal, notfound, thanks, outsourcing };
+export const pages = { home, services, service, remote, products, vepifind, about, contact, legal, deleteaccount, notfound, thanks, outsourcing };
